@@ -1,3 +1,3 @@
-| **Codigo**     | **Descripción**                                                                                      | **Estabilidad** | **Comentarios** |
+| **Codigo**     | **Facilitar el financiamiento de viajes educativos**                                                                                      | **Estabilidad** | **Comentarios** |
 |------------|------------------------------------------------------------------------------------------------------|----------------|-----------------|
-| OBJ–01     | Facilitar el financiamiento de viajes educativos | Alta           | Ninguno          |
+| OBJ–01     | Crear una plataforma que permita a los estudiantes recibir financiamiento de empresas, fundaciones o particulares interesados en apoyar la educación. | Alta           | Ninguno          |
