@@ -1,3 +1,3 @@
-| **ID**     | **Descripción**                                                                                      | **Estabilidad** | **Comentarios** |
+| **Codigo**     | **Descripción**                                                                                      | **Estabilidad** | **Comentarios** |
 |------------|------------------------------------------------------------------------------------------------------|----------------|-----------------|
-| OBJ–01     | El sistema deberá gestionar las cintas y películas disponibles en el vídeo club: adquisiciones, retiradas, disponibilidad, etc. | Alta           | Ninguno          |
+| OBJ–01     | Facilitar el financiamiento de viajes educativos | Alta           | Ninguno          |
