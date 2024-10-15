@@ -3,9 +3,9 @@
 | OBJ–01     | El sistema deberá gestionar los usuarios de la plataforma: altas, bajas, modificación de perfiles, roles (estudiantes, patrocinadores, administradores), verificación de identidad, etc. | Alta           | Ninguno          |
 
 
-| **Codigo**     | **Asegurar la transparencia en el uso de los fondos**                                                                                      | **Estabilidad** | **Comentarios** |
+| **Codigo**     | **Gestionar solicitudes de viaje**                                                                                      | **Estabilidad** | **Comentarios** |
 |------------|------------------------------------------------------------------------------------------------------|----------------|-----------------|
-| OBJ–02     | Utilizar contratos inteligentes para garantizar que los fondos sean liberados solo cuando se cumplan los acuerdos establecidos por el estudiante.| Alta           | Ninguno          |
+| OBJ–02     | El sistema deberá gestionar las solicitudes de viaje de los estudiantes: creación, edición, aprobación, rechazo, seguimiento del estado, etc.| Alta           | Ninguno          |
 
 | **Codigo**     | **Fomentar la formación integral de los estudiantes**                                                                                      | **Estabilidad** | **Comentarios** |
 |------------|------------------------------------------------------------------------------------------------------|----------------|-----------------|
