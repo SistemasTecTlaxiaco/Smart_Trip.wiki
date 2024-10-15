@@ -1,6 +1,6 @@
-| **Codigo**     | **Facilitar el financiamiento de viajes educativos**                                                                                      | **Estabilidad** | **Comentarios** |
+| **Codigo**     | **Gestionar a los usuarios**                                                                                      | **Estabilidad** | **Comentarios** |
 |------------|------------------------------------------------------------------------------------------------------|----------------|-----------------|
-| OBJ–01     | Crear una plataforma que permita a los estudiantes recibir financiamiento de empresas, fundaciones o particulares interesados en apoyar la educación. | Alta           | Ninguno          |
+| OBJ–01     | El sistema deberá gestionar los usuarios de la plataforma: altas, bajas, modificación de perfiles, roles (estudiantes, patrocinadores, administradores), verificación de identidad, etc. | Alta           | Ninguno          |
 
 
 | **Codigo**     | **Asegurar la transparencia en el uso de los fondos**                                                                                      | **Estabilidad** | **Comentarios** |
