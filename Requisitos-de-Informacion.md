@@ -1,0 +1,1 @@
+Informacion de requesitos de informacion
