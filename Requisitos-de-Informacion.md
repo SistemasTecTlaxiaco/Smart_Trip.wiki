@@ -1,5 +1,4 @@
-<html>
-<body>
+
 <!--StartFragment-->
 RI–01 | Información sobre solicitudes de viaje
 -- | --
@@ -12,5 +11,3 @@ Estabilidad | Alta
 Comentarios | Ninguno
 
 <!--EndFragment-->
-</body>
-</html>
