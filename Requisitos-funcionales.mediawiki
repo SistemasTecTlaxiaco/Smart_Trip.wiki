@@ -1,17 +1,22 @@
-1. Gestión de Usuarios
-RF-01: El sistema debe permitir que los estudiantes se registren en la plataforma proporcionando información personal y académica.
+{| class="wikitable"
+|+ Requisitos Funcionales
+|-
+! Requisito Funcional !! Descripción
+|-
+| GESTION DE USUARIOS || RF-01: El sistema debe permitir que los estudiantes se registren en la plataforma proporcionando información personal y académica.
 RF-02: El sistema debe permitir que los estudiantes modifiquen su perfil, incluyendo detalles como nombre, correo electrónico y documentos de identificación.
 RF-03: El sistema debe permitir que los administradores aprueben o rechacen el registro de nuevos usuarios para verificar su identidad.
 RF-04: El sistema debe permitir que los estudiantes y patrocinadores inicien sesión y cierren sesión en la plataforma.
-2. Gestión de Solicitudes de Viaje
-RF-05: El sistema debe permitir que los estudiantes creen una solicitud de viaje, proporcionando información detallada sobre el destino, objetivos, duración y presupuesto.
+|-
+|GESTION DE SOLICITUDES DE VIAJE || RF-05: El sistema debe permitir que los estudiantes creen una solicitud de viaje, proporcionando información detallada sobre el destino, objetivos, duración y presupuesto.
 RF-06: El sistema debe permitir que los estudiantes modifiquen su solicitud de viaje antes de que sea aprobada.
 RF-07: El sistema debe permitir que los administradores aprueben o rechacen las solicitudes de viaje.
 RF-08: El sistema debe permitir que los estudiantes consulten el estado de su solicitud de viaje en tiempo real.
 RF-09: El sistema debe registrar y gestionar hitos específicos de cada viaje, que serán revisados para la liberación de fondos.
-3. Gestión de Financiamiento
-RF-10: El sistema debe permitir que los patrocinadores vean una lista de solicitudes de viaje que requieren financiamiento.
+|-
+|GESTION DE FINANCIAMIENTO|| RF-10: El sistema debe permitir que los patrocinadores vean una lista de solicitudes de viaje que requieren financiamiento.
 RF-11: El sistema debe permitir que los patrocinadores seleccionen una solicitud específica para financiar, ya sea de forma total o parcial.
 RF-12: El sistema debe permitir a los patrocinadores aportar fondos a las solicitudes de viaje mediante contratos inteligentes, los cuales se ejecutarán automáticamente al cumplir ciertos hitos.
 RF-13: El sistema debe permitir que los administradores liberen los fondos a los estudiantes conforme cumplan con los hitos establecidos en cada solicitud.
 RF-14: El sistema debe registrar el historial de transacciones financieras asociadas a cada solicitud de viaje y permitir su consulta.
+|}
