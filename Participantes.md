@@ -1,1 +1,0 @@
-Integrantes de equipo
