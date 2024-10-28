@@ -1,1 +1,0 @@
-describir nuestro sistema
