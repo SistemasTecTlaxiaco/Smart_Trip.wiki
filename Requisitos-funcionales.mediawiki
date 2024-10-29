@@ -1,22 +1,75 @@
+== Caso de uso del subsistema Gestión de Usuarios ==
+
 {| class="wikitable"
-|+ Requisitos Funcionales
+! Requisito funcional
+| RF–01
 |-
-! Requisito Funcional !! Descripción
+! Nombre
+| Gestión de usuarios
 |-
-| GESTION DE USUARIOS || RF-01: El sistema debe permitir que los estudiantes se registren en la plataforma proporcionando información personal y académica.
-RF-02: El sistema debe permitir que los estudiantes modifiquen su perfil, incluyendo detalles como nombre, correo electrónico y documentos de identificación.
-RF-03: El sistema debe permitir que los administradores aprueben o rechacen el registro de nuevos usuarios para verificar su identidad.
-RF-04: El sistema debe permitir que los estudiantes y patrocinadores inicien sesión y cierren sesión en la plataforma.
+! Objetivos asociados
+| * OBJ–01 Facilitar el financiamiento de viajes educativos
+* OBJ–02 Asegurar la transparencia en el uso de los fondos
 |-
-|GESTION DE SOLICITUDES DE VIAJE || RF-05: El sistema debe permitir que los estudiantes creen una solicitud de viaje, proporcionando información detallada sobre el destino, objetivos, duración y presupuesto.
-RF-06: El sistema debe permitir que los estudiantes modifiquen su solicitud de viaje antes de que sea aprobada.
-RF-07: El sistema debe permitir que los administradores aprueben o rechacen las solicitudes de viaje.
-RF-08: El sistema debe permitir que los estudiantes consulten el estado de su solicitud de viaje en tiempo real.
-RF-09: El sistema debe registrar y gestionar hitos específicos de cada viaje, que serán revisados para la liberación de fondos.
+! Requisitos asociados
+| * RI–01 Información sobre usuarios
 |-
-|GESTION DE FINANCIAMIENTO|| RF-10: El sistema debe permitir que los patrocinadores vean una lista de solicitudes de viaje que requieren financiamiento.
-RF-11: El sistema debe permitir que los patrocinadores seleccionen una solicitud específica para financiar, ya sea de forma total o parcial.
-RF-12: El sistema debe permitir a los patrocinadores aportar fondos a las solicitudes de viaje mediante contratos inteligentes, los cuales se ejecutarán automáticamente al cumplir ciertos hitos.
-RF-13: El sistema debe permitir que los administradores liberen los fondos a los estudiantes conforme cumplan con los hitos establecidos en cada solicitud.
-RF-14: El sistema debe registrar el historial de transacciones financieras asociadas a cada solicitud de viaje y permitir su consulta.
+! Descripción
+| El sistema debe gestionar a los usuarios permitiendo el registro, modificación y verificación de cuentas. Los administradores deben poder aprobar o rechazar solicitudes de registro para asegurar la autenticidad de los estudiantes.
+|-
+! Precondición
+| El solicitante no está registrado en la plataforma y tiene la documentación necesaria.
+|-
+! Secuencia normal
+| {| class="wikitable"
+|-
+! Paso !! Acción
+|-
+| 1 || El usuario solicita al sistema iniciar el proceso de registro en la plataforma.
+|-
+| 2 || El sistema solicita los datos necesarios para el registro: nombre completo, correo electrónico, número de identificación estudiantil, y nivel académico.
+|-
+| 3 || El usuario ingresa los datos requeridos y los envía al sistema.
+|-
+| 4 || El sistema verifica que los datos sean válidos y que el correo electrónico no esté en uso.
+|-
+| 5 || Si los datos son válidos, el sistema almacena la información y envía una solicitud de verificación a un administrador.
+|-
+| 6 || El administrador revisa los datos y aprueba o rechaza la solicitud de registro del usuario.
+|-
+| 7 || El sistema notifica al usuario el resultado de la verificación y, si fue aprobado, activa su cuenta en la plataforma.
 |}
+|-
+! Postcondición
+| El usuario está registrado y tiene una cuenta activa en la plataforma.
+|-
+! Excepciones
+| {| class="wikitable"
+|-
+! Paso !! Acción
+|-
+| 3 || Si algún dato ingresado es inválido, el sistema notifica al usuario para que lo corrija antes de continuar.
+|-
+| 4 || Si el correo electrónico ya está en uso, el sistema informa al usuario y cancela el registro.
+|-
+| 6 || Si el administrador rechaza la solicitud, el sistema notifica al usuario y cancela la creación de la cuenta.
+|}
+|-
+! Rendimiento
+| {| class="wikitable"
+|-
+! Paso !! Cota de tiempo
+|-
+| 4 || 3 segundos
+|}
+|-
+! Frecuencia esperada
+| 100 veces/día.
+|-
+! Estabilidad
+| Alta.
+|-
+! Comentarios
+| La frecuencia de registro puede aumentar al inicio del ciclo académico.
+|}
+
