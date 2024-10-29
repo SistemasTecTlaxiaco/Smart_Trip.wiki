@@ -1,0 +1,74 @@
+== Caso de uso del subsistema Gestión de Solicitudes de Viaje ==
+
+{| class="wikitable"
+! Requisito funcional
+| RF–02
+|-
+! Nombre
+| Gestión de solicitudes de viaje
+|-
+! Objetivos asociados
+| * OBJ–01 Facilitar el financiamiento de viajes educativos
+* OBJ–03 Fomentar la formación integral de los estudiantes
+|-
+! Requisitos asociados
+| * RI–02 Información sobre solicitudes de viaje
+|-
+! Descripción
+| El sistema debe permitir a los estudiantes enviar solicitudes de viaje indicando el destino, motivo, duración, y presupuesto estimado. Los administradores podrán revisar, aprobar o rechazar cada solicitud, y los patrocinadores podrán acceder a solicitudes aprobadas para considerar su financiamiento.
+|-
+! Precondición
+| El estudiante está registrado en la plataforma y ha iniciado sesión.
+|-
+! Secuencia normal
+| {| class="wikitable"
+|-
+! Paso !! Acción
+|-
+| 1 || El estudiante accede al módulo de solicitudes de viaje y selecciona la opción para crear una nueva solicitud.
+|-
+| 2 || El sistema muestra un formulario en el que el estudiante debe ingresar el destino, motivo del viaje, duración, y presupuesto estimado.
+|-
+| 3 || El estudiante completa el formulario y envía la solicitud.
+|-
+| 4 || El sistema verifica que todos los campos estén completos y que el presupuesto esté dentro de los límites permitidos.
+|-
+| 5 || Si los datos son válidos, el sistema almacena la solicitud y la envía al administrador para su revisión.
+|-
+| 6 || El administrador revisa la solicitud y la aprueba o rechaza según la viabilidad del viaje.
+|-
+| 7 || El sistema notifica al estudiante sobre el resultado de la revisión, y, si la solicitud fue aprobada, la pone a disposición de los patrocinadores.
+|}
+|-
+! Postcondición
+| La solicitud de viaje del estudiante queda registrada en el sistema y, si es aprobada, está disponible para el financiamiento.
+|-
+! Excepciones
+| {| class="wikitable"
+|-
+! Paso !! Acción
+|-
+| 3 || Si el formulario no está completo o algún campo es incorrecto, el sistema notifica al estudiante para que corrija los datos antes de enviar la solicitud.
+|-
+| 4 || Si el presupuesto supera los límites establecidos, el sistema muestra un mensaje de error y cancela el envío de la solicitud.
+|-
+| 6 || Si el administrador rechaza la solicitud, el sistema notifica al estudiante, finalizando el caso de uso.
+|}
+|-
+! Rendimiento
+| {| class="wikitable"
+|-
+! Paso !! Cota de tiempo
+|-
+| 4 || 2 segundos
+|}
+|-
+! Frecuencia esperada
+| 50 veces/día.
+|-
+! Estabilidad
+| Alta.
+|-
+! Comentarios
+| La frecuencia de solicitudes puede aumentar en periodos previos a las vacaciones académicas.
+|}
