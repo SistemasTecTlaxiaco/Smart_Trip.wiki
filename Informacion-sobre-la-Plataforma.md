@@ -1,1 +1,0 @@
-Informacion acerca de la plataforma
