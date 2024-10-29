@@ -1,0 +1,72 @@
+== Caso de uso del subsistema Gestión de Financiamiento ==
+
+{| class="wikitable"
+! Requisito funcional
+| RF–03
+|-
+! Nombre
+| Gestión de financiamiento
+|-
+! Objetivos asociados
+| * OBJ–01 Facilitar el financiamiento de viajes educativos
+* OBJ–04 Promover la participación de patrocinadores
+|-
+! Requisitos asociados
+| * RI–03 Información sobre financiamiento de viajes
+|-
+! Descripción
+| El sistema debe permitir a los patrocinadores revisar solicitudes de viaje aprobadas y ofrecer financiamiento total o parcial para cubrir el costo estimado. El administrador puede también gestionar los fondos disponibles y asignar los aportes recibidos a las solicitudes pendientes.
+|-
+! Precondición
+| El patrocinador está registrado en la plataforma y ha iniciado sesión.
+|-
+! Secuencia normal
+| {| class="wikitable"
+|-
+! Paso !! Acción
+|-
+| 1 || El patrocinador accede al módulo de financiamiento y visualiza una lista de solicitudes de viaje aprobadas.
+|-
+| 2 || El patrocinador selecciona una solicitud de viaje en la que desea contribuir y revisa los detalles (destino, motivo, presupuesto estimado).
+|-
+| 3 || El sistema muestra opciones para financiar el viaje, ya sea con una cantidad específica o con un porcentaje del presupuesto.
+|-
+| 4 || El patrocinador introduce el monto que desea aportar y confirma la transacción.
+|-
+| 5 || El sistema registra el financiamiento y ajusta el saldo de la solicitud de viaje.
+|-
+| 6 || El sistema notifica al estudiante y al administrador sobre el financiamiento recibido.
+|-
+| 7 || Si el financiamiento cubre el total del presupuesto estimado, el sistema marca la solicitud como totalmente financiada.
+|}
+|-
+! Postcondición
+| El financiamiento del patrocinador queda registrado en el sistema, y el saldo de la solicitud de viaje se actualiza.
+|-
+! Excepciones
+| {| class="wikitable"
+|-
+! Paso !! Acción
+|-
+| 4 || Si el monto de financiamiento introducido excede el saldo restante de la solicitud, el sistema muestra un mensaje de error y sugiere un monto dentro del límite permitido.
+|-
+| 5 || Si el patrocinador cancela la operación antes de confirmar, el sistema descarta la transacción y el financiamiento no se registra.
+|}
+|-
+! Rendimiento
+| {| class="wikitable"
+|-
+! Paso !! Cota de tiempo
+|-
+| 4 || 3 segundos
+|}
+|-
+! Frecuencia esperada
+| 20 veces/día.
+|-
+! Estabilidad
+| Alta.
+|-
+! Comentarios
+| Se espera que la frecuencia de financiamientos aumente durante las campañas de recaudación o temporadas altas de viajes.
+|}
