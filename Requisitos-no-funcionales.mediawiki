@@ -1,0 +1,78 @@
+== Requisitos no funcionales ==
+
+{| class="wikitable"
+|+ 
+|-
+! RNF-01
+| Requisitos de criptomonedas específicas para los fondos
+|-
+| '''Objetivos asociados'''
+| –
+|-
+| '''Requisitos asociados'''
+| –
+|-
+| '''Descripción'''
+| Limitar los fondos a solo una criptomoneda específica (por ejemplo, Bitcoin) podría ser un error, ya que los usuarios pueden preferir opciones más estables o accesibles como stablecoins (USDT, DAI). Esto limitaría el alcance, ya que la volatilidad de ciertas criptomonedas podría desincentivar tanto a patrocinadores como a estudiantes.
+|-
+| '''Comentarios'''
+| ninguno
+|}
+
+{| class="wikitable"
+|+ 
+|-
+! RNF-02
+| Sin verificación de credenciales académicas de los estudiantes
+|-
+| '''Objetivos asociados'''
+| –
+|-
+| '''Requisitos asociados'''
+| –
+|-
+| '''Descripción'''
+| No contar con un sistema para verificar los antecedentes académicos o la legitimidad de los proyectos de viaje podría hacer que patrocinadores pierdan confianza en la plataforma, afectando la credibilidad del proyecto.
+|-
+| '''Comentarios'''
+| ninguno
+|}
+
+{| class="wikitable"
+|+ 
+|-
+! RNF-03
+| Sistema de recompensas poco atractivo para patrocinadores
+|-
+| '''Objetivos asociados'''
+| –
+|-
+| '''Requisitos asociados'''
+| –
+|-
+| '''Descripción'''
+| Si las recompensas para patrocinadores son muy limitadas, como ofrecer solo menciones en redes sociales o certificados sin valor añadido, muchos pueden no ver incentivos claros para participar, haciendo que la plataforma pierda atractivo para ellos.
+|-
+| '''Comentarios'''
+| ninguno
+|}
+
+{| class="wikitable"
+|+ 
+|-
+! RNF-04
+| Estructura de tarifas altas por transacción en la plataforma
+|-
+| '''Objetivos asociados'''
+| –
+|-
+| '''Requisitos asociados'''
+| –
+|-
+| '''Descripción'''
+| Si las tarifas de transacción (fees) para transferencias en contratos inteligentes son demasiado elevadas, los estudiantes podrían recibir menos fondos, y los patrocinadores podrían optar por métodos de apoyo más económicos, dificultando el crecimiento de la plataforma.
+|-
+| '''Comentarios'''
+| ninguno
+|}
+
