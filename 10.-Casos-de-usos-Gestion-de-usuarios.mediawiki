@@ -1,21 +1,214 @@
-== Caso de uso del subsistema Gestión de Usuarios ==
-
 {| class="wikitable"
 ! Requisito funcional
-| RF–01
+| RF–02
 |-
 ! Nombre
-| Gestión de usuarios
+| Buscar usuario
 |-
 ! Objetivos asociados
 | * OBJ–01 Facilitar el financiamiento de viajes educativos
 * OBJ–02 Asegurar la transparencia en el uso de los fondos
 |-
 ! Requisitos asociados
-| * RI–01 Información sobre usuarios
+| * RI–02 Información detallada sobre usuarios registrados
 |-
 ! Descripción
-| El sistema debe gestionar a los usuarios permitiendo el registro, modificación y verificación de cuentas. Los administradores deben poder aprobar o rechazar solicitudes de registro para asegurar la autenticidad de los estudiantes.
+| El sistema debe permitir a los administradores y usuarios registrados buscar perfiles de usuario por nombre, correo electrónico o número de identificación estudiantil.
+|-
+! Precondición
+| El usuario tiene permisos para realizar búsquedas en la plataforma.
+|-
+! Secuencia normal
+| {| class="wikitable"
+|-
+! Paso !! Acción
+|-
+| 1 || El usuario solicita realizar una búsqueda de usuario.
+|-
+| 2 || El sistema solicita los criterios de búsqueda: nombre, correo electrónico, o número de identificación estudiantil.
+|-
+| 3 || El usuario ingresa el criterio y envía la solicitud.
+|-
+| 4 || El sistema busca en la base de datos y muestra los resultados correspondientes.
+|}
+|-
+! Postcondición
+| El usuario visualiza los resultados de la búsqueda en la plataforma.
+|-
+! Excepciones
+| {| class="wikitable"
+|-
+! Paso !! Acción
+|-
+| 4 || Si no se encuentran resultados, el sistema notifica al usuario y ofrece la opción de modificar la búsqueda.
+|}
+|-
+! Rendimiento
+| {| class="wikitable"
+|-
+! Paso !! Cota de tiempo
+|-
+| 4 || 2 segundos
+|}
+|-
+! Frecuencia esperada
+| 200 veces/día
+|-
+! Estabilidad
+| Alta
+|-
+! Comentarios
+| La función de búsqueda debe ser accesible solo para usuarios con permisos adecuados.
+|}
+
+{| class="wikitable"
+! Requisito funcional
+| RF–03
+|-
+! Nombre
+| Actualizar usuario
+|-
+! Objetivos asociados
+| * OBJ–01 Facilitar el financiamiento de viajes educativos
+* OBJ–02 Asegurar la transparencia en el uso de los fondos
+|-
+! Requisitos asociados
+| * RI–03 Información actualizada de usuarios
+|-
+! Descripción
+| El sistema debe permitir que los usuarios actualicen su información personal y que los administradores modifiquen datos esenciales en caso de ser necesario.
+|-
+! Precondición
+| El usuario está registrado y autenticado en la plataforma.
+|-
+! Secuencia normal
+| {| class="wikitable"
+|-
+! Paso !! Acción
+|-
+| 1 || El usuario solicita realizar una actualización de su perfil.
+|-
+| 2 || El sistema muestra la información actual del usuario.
+|-
+| 3 || El usuario edita los campos necesarios y envía la solicitud de actualización.
+|-
+| 4 || El sistema verifica la validez de los datos ingresados.
+|-
+| 5 || Si los datos son válidos, el sistema guarda los cambios y notifica al usuario.
+|}
+|-
+! Postcondición
+| La información del usuario queda actualizada en la plataforma.
+|-
+! Excepciones
+| {| class="wikitable"
+|-
+! Paso !! Acción
+|-
+| 3 || Si algún dato ingresado es inválido, el sistema notifica al usuario para que lo corrija antes de continuar.
+|}
+|-
+! Rendimiento
+| {| class="wikitable"
+|-
+! Paso !! Cota de tiempo
+|-
+| 4 || 3 segundos
+|}
+|-
+! Frecuencia esperada
+| 50 veces/día
+|-
+! Estabilidad
+| Media
+|-
+! Comentarios
+| La actualización de datos personales debe estar limitada a campos permitidos por el sistema.
+|}
+
+
+{| class="wikitable"
+! Requisito funcional
+| RF–04
+|-
+! Nombre
+| Eliminar usuario
+|-
+! Objetivos asociados
+| * OBJ–01 Facilitar el financiamiento de viajes educativos
+* OBJ–02 Asegurar la transparencia en el uso de los fondos
+|-
+! Requisitos asociados
+| * RI–04 Baja de usuarios no activos o que ya no cumplen con los requisitos
+|-
+! Descripción
+| El sistema debe permitir a los administradores eliminar cuentas de usuarios que no cumplen con los requisitos o que han solicitado la eliminación de su perfil.
+|-
+! Precondición
+| El usuario está registrado, y un administrador tiene permisos para gestionar eliminaciones.
+|-
+! Secuencia normal
+| {| class="wikitable"
+|-
+! Paso !! Acción
+|-
+| 1 || El administrador solicita eliminar el perfil de un usuario.
+|-
+| 2 || El sistema solicita confirmación de la acción de eliminación.
+|-
+| 3 || El administrador confirma la eliminación.
+|-
+| 4 || El sistema elimina el perfil del usuario y toda la información asociada.
+|-
+| 5 || El sistema notifica al administrador sobre la eliminación exitosa.
+|}
+|-
+! Postcondición
+| El usuario ha sido eliminado de la plataforma.
+|-
+! Excepciones
+| {| class="wikitable"
+|-
+! Paso !! Acción
+|-
+| 2 || Si el administrador cancela la acción, el sistema no realiza ninguna modificación.
+|}
+|-
+! Rendimiento
+| {| class="wikitable"
+|-
+! Paso !! Cota de tiempo
+|-
+| 4 || 2 segundos
+|}
+|-
+! Frecuencia esperada
+| 10 veces/día
+|-
+! Estabilidad
+| Alta
+|-
+! Comentarios
+| La eliminación de usuarios debe cumplir con las normativas de protección de datos.
+|}
+
+
+{| class="wikitable"
+! Requisito funcional
+| RF–05
+|-
+! Nombre
+| Agregar usuario
+|-
+! Objetivos asociados
+| * OBJ–01 Facilitar el financiamiento de viajes educativos
+* OBJ–02 Asegurar la transparencia en el uso de los fondos
+|-
+! Requisitos asociados
+| * RI–05 Registro de nuevos usuarios en la plataforma
+|-
+! Descripción
+| El sistema debe permitir a nuevos usuarios registrarse en la plataforma proporcionando sus datos personales, los cuales serán revisados por un administrador para validar su autenticidad.
 |-
 ! Precondición
 | El solicitante no está registrado en la plataforma y tiene la documentación necesaria.
@@ -25,7 +218,7 @@
 |-
 ! Paso !! Acción
 |-
-| 1 || El usuario solicita al sistema iniciar el proceso de registro en la plataforma.
+| 1 || El usuario solicita iniciar el proceso de registro en la plataforma.
 |-
 | 2 || El sistema solicita los datos necesarios para el registro: nombre completo, correo electrónico, número de identificación estudiantil, y nivel académico.
 |-
@@ -58,18 +251,8 @@
 ! Rendimiento
 | {| class="wikitable"
 |-
-! Paso !! Cota de tiempo
-|-
-| 4 || 3 segundos
-|}
-|-
-! Frecuencia esperada
-| 100 veces/día.
-|-
-! Estabilidad
-| Alta.
-|-
-! Comentarios
-| La frecuencia de registro puede aumentar al inicio del ciclo académico.
-|}
+! P
+
+
+
 
