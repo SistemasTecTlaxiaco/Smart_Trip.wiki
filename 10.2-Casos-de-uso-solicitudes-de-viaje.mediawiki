@@ -72,3 +72,207 @@
 ! Comentarios
 | La frecuencia de solicitudes puede aumentar en periodos previos a las vacaciones académicas.
 |}
+
+
+{| class="wikitable"
+! Requisito funcional
+| RF–06
+|-
+! Nombre
+| Crear solicitud de viaje
+|-
+! Objetivos asociados
+| * OBJ–01 Facilitar el financiamiento de viajes educativos
+* OBJ–03 Fomentar la formación integral de los estudiantes
+|-
+! Requisitos asociados
+| * RI–06 Registro de nuevas solicitudes de viaje
+|-
+! Descripción
+| El sistema debe permitir a los estudiantes crear una solicitud de viaje proporcionando detalles del destino, motivo, duración y presupuesto estimado.
+|-
+! Precondición
+| El estudiante está registrado en la plataforma y ha iniciado sesión.
+|-
+! Secuencia normal
+| {| class="wikitable"
+|-
+! Paso !! Acción
+|-
+| 1 || El estudiante accede al módulo de solicitudes de viaje y selecciona la opción para crear una nueva solicitud.
+|-
+| 2 || El sistema muestra un formulario en el que el estudiante debe ingresar el destino, motivo del viaje, duración, y presupuesto estimado.
+|-
+| 3 || El estudiante completa el formulario y envía la solicitud.
+|-
+| 4 || El sistema verifica que todos los campos estén completos y que el presupuesto esté dentro de los límites permitidos.
+|-
+| 5 || Si los datos son válidos, el sistema almacena la solicitud y la envía al administrador para su revisión.
+|-
+| 6 || El sistema notifica al estudiante que su solicitud fue creada exitosamente y está pendiente de revisión.
+|}
+|-
+! Postcondición
+| La solicitud de viaje queda registrada en el sistema en estado pendiente.
+|-
+! Excepciones
+| {| class="wikitable"
+|-
+! Paso !! Acción
+|-
+| 3 || Si el formulario no está completo o algún campo es incorrecto, el sistema notifica al estudiante para que corrija los datos antes de enviar la solicitud.
+|-
+| 4 || Si el presupuesto supera los límites establecidos, el sistema muestra un mensaje de error y cancela el envío de la solicitud.
+|}
+|-
+! Rendimiento
+| {| class="wikitable"
+|-
+! Paso !! Cota de tiempo
+|-
+| 4 || 2 segundos
+|}
+|-
+! Frecuencia esperada
+| 50 veces/día
+|-
+! Estabilidad
+| Alta
+|-
+! Comentarios
+| La frecuencia de creación de solicitudes puede aumentar en períodos previos a las vacaciones académicas.
+|}
+
+
+{| class="wikitable"
+! Requisito funcional
+| RF–07
+|-
+! Nombre
+| Editar solicitud de viaje
+|-
+! Objetivos asociados
+| * OBJ–01 Facilitar el financiamiento de viajes educativos
+|-
+! Requisitos asociados
+| * RI–07 Modificación de solicitudes de viaje
+|-
+! Descripción
+| El sistema debe permitir a los estudiantes editar detalles de su solicitud de viaje (destino, motivo, duración, presupuesto estimado) mientras esté en estado pendiente.
+|-
+! Precondición
+| La solicitud de viaje está en estado pendiente y el estudiante ha iniciado sesión.
+|-
+! Secuencia normal
+| {| class="wikitable"
+|-
+! Paso !! Acción
+|-
+| 1 || El estudiante accede a su lista de solicitudes de viaje y selecciona una solicitud en estado pendiente.
+|-
+| 2 || El sistema muestra el formulario con los datos actuales de la solicitud.
+|-
+| 3 || El estudiante realiza las modificaciones necesarias y envía la solicitud actualizada.
+|-
+| 4 || El sistema verifica que los datos actualizados sean válidos.
+|-
+| 5 || Si los datos son válidos, el sistema actualiza la solicitud en la base de datos.
+|-
+| 6 || El sistema notifica al estudiante que la solicitud fue actualizada exitosamente.
+|}
+|-
+! Postcondición
+| La solicitud de viaje es actualizada con los nuevos datos proporcionados por el estudiante.
+|-
+! Excepciones
+| {| class="wikitable"
+|-
+! Paso !! Acción
+|-
+| 3 || Si algún campo es incorrecto o incompleto, el sistema notifica al estudiante para que lo corrija antes de guardar los cambios.
+|-
+| 4 || Si el presupuesto excede los límites permitidos, el sistema muestra un mensaje de error y no guarda los cambios.
+|}
+|-
+! Rendimiento
+| {| class="wikitable"
+|-
+! Paso !! Cota de tiempo
+|-
+| 4 || 2 segundos
+|}
+|-
+! Frecuencia esperada
+| 20 veces/día
+|-
+! Estabilidad
+| Alta
+|-
+! Comentarios
+| La edición solo está permitida para solicitudes en estado pendiente.
+|}
+
+
+
+{| class="wikitable"
+! Requisito funcional
+| RF–08
+|-
+! Nombre
+| Eliminar solicitud de viaje
+|-
+! Objetivos asociados
+| * OBJ–01 Facilitar el financiamiento de viajes educativos
+|-
+! Requisitos asociados
+| * RI–08 Eliminación de solicitudes de viaje
+|-
+! Descripción
+| El sistema debe permitir a los estudiantes eliminar solicitudes de viaje mientras estén en estado pendiente.
+|-
+! Precondición
+| La solicitud de viaje está en estado pendiente y el estudiante ha iniciado sesión.
+|-
+! Secuencia normal
+| {| class="wikitable"
+|-
+! Paso !! Acción
+|-
+| 1 || El estudiante accede a su lista de solicitudes de viaje y selecciona una solicitud en estado pendiente para eliminar.
+|-
+| 2 || El sistema solicita confirmación para proceder con la eliminación.
+|-
+| 3 || El estudiante confirma la eliminación.
+|-
+| 4 || El sistema elimina la solicitud de viaje y notifica al estudiante que se ha eliminado exitosamente.
+|}
+|-
+! Postcondición
+| La solicitud de viaje es eliminada de la plataforma y no está disponible para revisión o financiamiento.
+|-
+! Excepciones
+| {| class="wikitable"
+|-
+! Paso !! Acción
+|-
+| 2 || Si el estudiante cancela la confirmación, el sistema no elimina la solicitud.
+|}
+|-
+! Rendimiento
+| {| class="wikitable"
+|-
+! Paso !! Cota de tiempo
+|-
+| 4 || 1 segundo
+|}
+|-
+! Frecuencia esperada
+| 10 veces/día
+|-
+! Estabilidad
+| Alta
+|-
+! Comentarios
+| La eliminación solo está permitida para solicitudes que aún no han sido revisadas por un administrador.
+|}
+
