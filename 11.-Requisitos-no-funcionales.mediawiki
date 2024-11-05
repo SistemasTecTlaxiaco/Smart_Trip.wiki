@@ -76,3 +76,63 @@
 | ninguno
 |}
 
+
+{| class="wikitable"
+|+ 
+|-
+! RNF-05
+| Portabilidad del sistema
+|-
+| '''Objetivos asociados'''
+| – 
+|-
+| '''Requisitos asociados'''
+| – 
+|-
+| '''Descripción'''
+| El sistema debe ser accesible desde diferentes dispositivos (computadoras, tabletas y smartphones) y navegadores para garantizar que los usuarios puedan gestionar sus solicitudes y financiamiento de manera conveniente y flexible. Esto permitirá un acceso más amplio y mejorará la experiencia del usuario.
+|-
+| '''Comentarios'''
+| La portabilidad es esencial para aumentar la adopción de la plataforma, especialmente entre los estudiantes que utilizan dispositivos móviles.
+|}
+
+
+{| class="wikitable"
+|+ 
+|-
+! RNF-06
+| Eficiencia del sistema
+|-
+| '''Objetivos asociados'''
+| – 
+|-
+| '''Requisitos asociados'''
+| – 
+|-
+| '''Descripción'''
+| El sistema debe ser eficiente en el uso de recursos, tanto en términos de procesamiento como de almacenamiento. Esto incluye optimizar las consultas a la base de datos y la gestión de datos en memoria para reducir el tiempo de carga y mejorar la experiencia del usuario al interactuar con la plataforma.
+|-
+| '''Comentarios'''
+| La eficiencia es crucial para manejar un gran volumen de solicitudes y transacciones, especialmente en períodos de alta demanda.
+|}
+
+
+{| class="wikitable"
+|+ 
+|-
+! RNF-07
+| Rapidez en las transacciones
+|-
+| '''Objetivos asociados'''
+| – 
+|-
+| '''Requisitos asociados'''
+| – 
+|-
+| '''Descripción'''
+| El sistema debe garantizar que las transacciones y actualizaciones de estado se procesen rápidamente, idealmente en menos de 3 segundos. Esto es importante para mantener la satisfacción del usuario y evitar frustraciones al interactuar con la plataforma.
+|-
+| '''Comentarios'''
+| Una rápida respuesta del sistema es fundamental para fomentar la participación activa de patrocinadores y estudiantes en la plataforma.
+|}
+
