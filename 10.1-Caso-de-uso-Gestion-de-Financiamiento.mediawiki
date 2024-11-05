@@ -70,3 +70,273 @@
 ! Comentarios
 | Se espera que la frecuencia de financiamientos aumente durante las campañas de recaudación o temporadas altas de viajes.
 |}
+
+
+{| class="wikitable"
+! Requisito funcional
+| RF–04
+|-
+! Nombre
+| Buscar perfil de patrocinadores
+|-
+! Objetivos asociados
+| * OBJ–04 Promover la participación de patrocinadores
+|-
+! Requisitos asociados
+| * RI–04 Información detallada sobre patrocinadores registrados
+|-
+! Descripción
+| El sistema debe permitir a los administradores buscar perfiles de patrocinadores por nombre, correo electrónico o tipo de financiamiento ofrecido.
+|-
+! Precondición
+| El administrador está autenticado en la plataforma.
+|-
+! Secuencia normal
+| {| class="wikitable"
+|-
+! Paso !! Acción
+|-
+| 1 || El administrador solicita realizar una búsqueda de patrocinador.
+|-
+| 2 || El sistema solicita los criterios de búsqueda: nombre, correo electrónico, o tipo de financiamiento.
+|-
+| 3 || El administrador ingresa el criterio y envía la solicitud.
+|-
+| 4 || El sistema busca en la base de datos y muestra los resultados correspondientes.
+|}
+|-
+! Postcondición
+| El administrador visualiza los resultados de la búsqueda en la plataforma.
+|-
+! Excepciones
+| {| class="wikitable"
+|-
+! Paso !! Acción
+|-
+| 4 || Si no se encuentran resultados, el sistema notifica al administrador y ofrece la opción de modificar la búsqueda.
+|}
+|-
+! Rendimiento
+| {| class="wikitable"
+|-
+! Paso !! Cota de tiempo
+|-
+| 4 || 2 segundos
+|}
+|-
+! Frecuencia esperada
+| 10 veces/día
+|-
+! Estabilidad
+| Alta
+|-
+! Comentarios
+| La función de búsqueda debe estar disponible solo para administradores.
+|}
+
+
+{| class="wikitable"
+! Requisito funcional
+| RF–05
+|-
+! Nombre
+| Eliminar perfil de patrocinador
+|-
+! Objetivos asociados
+| * OBJ–04 Promover la participación de patrocinadores
+|-
+! Requisitos asociados
+| * RI–05 Gestión de baja de patrocinadores inactivos o que ya no cumplen con los requisitos
+|-
+! Descripción
+| El sistema debe permitir a los administradores eliminar perfiles de patrocinadores que ya no están activos o que han solicitado la baja de la plataforma.
+|-
+! Precondición
+| El administrador está autenticado en la plataforma y tiene permisos para eliminar patrocinadores.
+|-
+! Secuencia normal
+| {| class="wikitable"
+|-
+! Paso !! Acción
+|-
+| 1 || El administrador solicita eliminar el perfil de un patrocinador.
+|-
+| 2 || El sistema solicita confirmación de la acción de eliminación.
+|-
+| 3 || El administrador confirma la eliminación.
+|-
+| 4 || El sistema elimina el perfil del patrocinador y toda la información asociada.
+|-
+| 5 || El sistema notifica al administrador sobre la eliminación exitosa.
+|}
+|-
+! Postcondición
+| El patrocinador ha sido eliminado de la plataforma.
+|-
+! Excepciones
+| {| class="wikitable"
+|-
+! Paso !! Acción
+|-
+| 2 || Si el administrador cancela la acción, el sistema no realiza ninguna modificación.
+|}
+|-
+! Rendimiento
+| {| class="wikitable"
+|-
+! Paso !! Cota de tiempo
+|-
+| 4 || 2 segundos
+|}
+|-
+! Frecuencia esperada
+| 5 veces/día
+|-
+! Estabilidad
+| Alta
+|-
+! Comentarios
+| La eliminación de patrocinadores debe cumplir con las normativas de protección de datos.
+|}
+
+
+
+{| class="wikitable"
+! Requisito funcional
+| RF–06
+|-
+! Nombre
+| Actualizar patrocinador
+|-
+! Objetivos asociados
+| * OBJ–04 Promover la participación de patrocinadores
+|-
+! Requisitos asociados
+| * RI–06 Información actualizada de patrocinadores
+|-
+! Descripción
+| El sistema debe permitir a los patrocinadores actualizar su información de perfil, como sus datos de contacto y el tipo de financiamiento que ofrecen.
+|-
+! Precondición
+| El patrocinador está autenticado en la plataforma.
+|-
+! Secuencia normal
+| {| class="wikitable"
+|-
+! Paso !! Acción
+|-
+| 1 || El patrocinador solicita realizar una actualización de su perfil.
+|-
+| 2 || El sistema muestra la información actual del patrocinador.
+|-
+| 3 || El patrocinador edita los campos necesarios y envía la solicitud de actualización.
+|-
+| 4 || El sistema verifica la validez de los datos ingresados.
+|-
+| 5 || Si los datos son válidos, el sistema guarda los cambios y notifica al patrocinador.
+|}
+|-
+! Postcondición
+| La información del patrocinador queda actualizada en la plataforma.
+|-
+! Excepciones
+| {| class="wikitable"
+|-
+! Paso !! Acción
+|-
+| 3 || Si algún dato ingresado es inválido, el sistema notifica al patrocinador para que lo corrija antes de continuar.
+|}
+|-
+! Rendimiento
+| {| class="wikitable"
+|-
+! Paso !! Cota de tiempo
+|-
+| 4 || 3 segundos
+|}
+|-
+! Frecuencia esperada
+| 10 veces/día
+|-
+! Estabilidad
+| Media
+|-
+! Comentarios
+| La actualización de datos personales debe estar limitada a campos permitidos por el sistema.
+|}
+
+
+
+{| class="wikitable"
+! Requisito funcional
+| RF–07
+|-
+! Nombre
+| Agregar patrocinador
+|-
+! Objetivos asociados
+| * OBJ–01 Facilitar el financiamiento de viajes educativos
+* OBJ–04 Promover la participación de patrocinadores
+|-
+! Requisitos asociados
+| * RI–07 Registro de nuevos patrocinadores en la plataforma
+|-
+! Descripción
+| El sistema debe permitir que nuevos patrocinadores se registren en la plataforma proporcionando sus datos, los cuales serán revisados y aprobados por un administrador.
+|-
+! Precondición
+| El patrocinador potencial no está registrado en la plataforma y tiene la documentación necesaria.
+|-
+! Secuencia normal
+| {| class="wikitable"
+|-
+! Paso !! Acción
+|-
+| 1 || El patrocinador potencial solicita iniciar el proceso de registro en la plataforma.
+|-
+| 2 || El sistema solicita los datos necesarios para el registro: nombre, correo electrónico, tipo de financiamiento, y detalles de contacto.
+|-
+| 3 || El patrocinador ingresa los datos requeridos y los envía al sistema.
+|-
+| 4 || El sistema verifica que los datos sean válidos y que el correo electrónico no esté en uso.
+|-
+| 5 || Si los datos son válidos, el sistema almacena la información y envía una solicitud de verificación a un administrador.
+|-
+| 6 || El administrador revisa los datos y aprueba o rechaza la solicitud de registro del patrocinador.
+|-
+| 7 || El sistema notifica al patrocinador el resultado de la verificación y, si fue aprobado, activa su cuenta en la plataforma.
+|}
+|-
+! Postcondición
+| El patrocinador está registrado y tiene una cuenta activa en la plataforma.
+|-
+! Excepciones
+| {| class="wikitable"
+|-
+! Paso !! Acción
+|-
+| 3 || Si algún dato ingresado es inválido, el sistema notifica al patrocinador para que lo corrija antes de continuar.
+|-
+| 4 || Si el correo electrónico ya está en uso, el sistema informa al patrocinador y cancela el registro.
+|-
+| 6 || Si el administrador rechaza la solicitud, el sistema notifica al patrocinador y cancela la creación de la cuenta.
+|}
+|-
+! Rendimiento
+| {| class="wikitable"
+|-
+! Paso !! Cota de tiempo
+|-
+| 4 || 3 segundos
+|}
+|-
+! Frecuencia esperada
+| 5 veces/día
+|-
+! Estabilidad
+| Alta
+|-
+! Comentarios
+| La frecuencia de registro puede aumentar en períodos de campaña de financiamiento.
+|}
+
